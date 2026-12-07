@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+src/student_manager/__init__.py
+src/student_manager/analytics.py
+src/student_manager/main.py
+src/student_manager/models.py
+src/student_manager/parallel.py
+src/student_manager/profiling.py
+src/student_manager/services.py
+src/student_manager.egg-info/PKG-INFO
+src/student_manager.egg-info/SOURCES.txt
+src/student_manager.egg-info/dependency_links.txt
+src/student_manager.egg-info/requires.txt
+src/student_manager.egg-info/top_level.txt
+tests/test_parallel.py
+tests/test_race_demo.py
+tests/test_services.py

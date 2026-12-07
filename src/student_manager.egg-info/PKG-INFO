@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: student_manager
+Version: 0.9.0
+Summary: Student Manager: profiling and optimization (lab 9)
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.24
+Provides-Extra: dev
+Requires-Dist: pytest>=7; extra == "dev"
+Requires-Dist: matplotlib>=3.7; extra == "dev"
